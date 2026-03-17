@@ -1,0 +1,11 @@
+name = "ForgeScript"
+grammar = "forge"
+path_suffixes = ["forge"]
+roots = ["forgeconfig.json"]
+line_comment = "//"
+block_comment = ["/*", "*/"]
+brackets = [
+    { start = "[", end = "]", close = true, newline = true },
+    { start = "(", end = ")", close = true, newline = true },
+]
+word_characters = ["_", "$"]

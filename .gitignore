@@ -1,0 +1,7 @@
+target/
+*.wasm
+*.tmp
+metadata.json
+ForgeLSP
+ForgeLSP.exe
+binary-state.json
